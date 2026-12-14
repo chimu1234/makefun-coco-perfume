@@ -1,8 +1,8 @@
 # Citrus-Rose Patchouli — Inspired-By DIY Perfume Recipe
 
-![Bounty](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)
-![Rank](https://make.fun/badge/chimu1234/makefun-coco-perfume/rank.svg)
-![Reward](https://make.fun/badge/chimu1234/makefun-coco-perfume/reward.svg)
+[![make.fun · u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/chimu1234/makefun-coco-perfume/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/chimu1234/makefun-coco-perfume/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 Entry for [The Coco Mademoiselle Copycat Perfume Recipe Contest](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186) on make.fun: one short, original DIY recipe for a homemade perfume in the spirit of the fragrance's public notes — Sicilian orange and bergamot on top, May rose, jasmine and lychee in the heart, patchouli, vetiver, vanilla and white musk at the base. It is an inspired-by blend, not the commercial formula, and the trademark is not used as the product name.
 
